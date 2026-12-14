@@ -7,7 +7,7 @@ Rubric notes: 64 characters, three beats — woke at 7, blinked
 "professionally", 9:40. The adverb does all the work: it makes
 the blink sound like a skill performed correctly, which is
 exactly why it cost two hours and forty minutes. Revision
-kept the winner text unchanged.
+kept the winner text unchanged; 64 of 120 characters used.
 """
 
 import os
